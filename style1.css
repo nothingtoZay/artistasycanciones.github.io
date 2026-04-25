@@ -1,0 +1,88 @@
+/*custom font*/
+@import url(https://fonts.googleapis.com/css2?family=Poppins&display=swap);
+
+/*basic reset*/
+* {margin: 0; padding: 0;}
+
+html {
+	height: 100%;
+	/*Image only BG fallback*/
+	
+	/*background = gradient + image pattern combo*/
+	background: 
+		linear-gradient(rgb(0, 0, 0), rgb(20, 90, 29));
+}
+
+body {
+	font-family: poppins, arial, verdana;
+}
+/*form styles*/
+#msform {
+	width: 400px;
+	margin: 30px auto;
+	justify-content: center;
+	text-align: center;
+	position: relative;
+}
+#msform fieldset {
+	background: black;
+	border: 0 none;
+	border-radius: 8px;
+	box-shadow: 0 0 15px 1px rgba(0, 0, 0, 0.829);
+	padding: 30px 30px;
+	box-sizing: border-box;
+	width: 100%;
+	margin: 0 10%;
+	
+	/*stacking fieldsets above each other*/
+	position: relative;
+}
+
+/*inputs*/
+#msform input, #msform textarea {
+	padding: 10px;
+	border: none;
+	border-radius: 8px;
+	margin-bottom: 20px;
+	width: 100%;
+	box-sizing: border-box;
+	font-family: poppins;
+	color: #000000;
+	font-size: 13px;
+}
+/*buttons*/
+#msform .action-button {
+    width: 150px;
+    background: #1DB954;
+    font-weight: bold;
+    color: #000;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    padding: 10px 20px;
+    margin: 15px 8px;
+	text-decoration: none;
+    font-size: 14px;
+
+    display: inline-block; 
+    transition: all 0.3s ease; 
+}
+
+#msform .action-button:hover {
+    background-color: #1ed760;
+    transform: scale(1.05); 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4); 
+}
+/*headings*/
+.fs-title {
+	font-size: 15px;
+	text-transform: uppercase;
+	color: #ffffff;
+	margin-bottom: 15px;
+}
+.fs-subtitle {
+	font-weight: normal;
+	font-size: 13px;
+	color: #666;
+	margin-bottom: 20px;
+}

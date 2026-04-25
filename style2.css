@@ -1,0 +1,168 @@
+h2 { color:white; }
+h4 { color:white; }
+
+#logo {
+    justify-content: left;
+    margin: 3%;
+}
+
+#navegador {
+    text-align: center;
+    font-size: medium;
+    color: white;
+    margin:0%;
+}
+
+#principal {
+    text-align: left;
+    margin: 4%;
+}
+
+#subtitulo {
+    text-align: left;
+    margin: 4%;
+    color: #1DB954;
+}
+
+#contenedor {
+    text-align: center;
+    margin: 5%;
+}
+
+body {
+  padding-bottom: 100px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-btn {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-flex;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  color: #1DB954;
+}
+
+.lista-canciones {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  width: 700px;
+}
+
+.lista-canciones li {
+  background-color: #121212;
+  color: white;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+  cursor: pointer;
+  text-align: center;
+}
+
+.lista-canciones li:hover {
+  background-color: #1DB954;
+  color: black;
+  transform: scale(1.03);
+}
+
+.detalle {
+  max-height: 0;
+  overflow: hidden;
+  transition: 0.4s ease;
+  font-size: 14px;
+  color: #b3b3b3;
+  margin-top: 5px;
+}
+
+.lista-canciones li.activo .detalle {
+  max-height: 100px;
+}
+
+.reproductor {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #181818;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 15px;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.5);
+}
+
+.controles button {
+  background: #1DB954;
+  border: none;
+  margin: 0 5px;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.artista {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.foto-artista {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%; 
+  object-fit: cover;
+}
+
+.artista p {
+  display: flex;
+  align-items: center;
+}
+
+@media (max-width: 600px) {
+
+  #principal {
+    margin: 20px;
+    text-align: center;
+  }
+
+  .lista-canciones {
+    width: 95%;
+  }
+
+  .lista-canciones li {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .reproductor {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    height: 100px;
+  }
+
+  #player {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+  }
+}

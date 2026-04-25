@@ -1,0 +1,90 @@
+<html>
+<head>
+<title> Gorillaz </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style2.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="background: linear-gradient(to top, #b68133 0%, #121212 90%); font-family: 'Poppins', sans-serif;">
+
+<div id="logo">
+    <img src="img/Spotify.png" width="100" height="30">
+</div>
+    
+<nav>
+    <div class="nav">
+        <a href="Inicio.html" class="nav-btn">Inicio</a>
+        <a href="Gorillaz.html" class="nav-btn">Artista</a>
+    </div>
+</nav>
+
+<main id="principal">
+<div class="artista">
+  <img src="img/Gorillaz.jpg" class="foto-artista">
+  <p style="color: white; font-size: xxx-large;"><b> Gorillaz </b></p>
+</div>
+    
+<hr>
+<p style="color: white;">
+Gorillaz es una banda virtual británica creada en 1998 por Damon Albarn y Jamie Hewlett. Está compuesta por personajes ficticios, lo que la distingue por su enfoque visual y conceptual, además de su música innovadora que mezcla géneros como rock alternativo, hip-hop y electrónica. <br>
+Alcanzaron fama internacional con canciones como “Clint Eastwood” y “Feel Good Inc.”, consolidando un estilo único que combina música y animación. A lo largo de su carrera, han colaborado con numerosos artistas y explorado diferentes sonidos, manteniéndose como un proyecto en constante evolución. <br>
+Su propuesta artística ha influido en la música contemporánea, destacando por romper los límites tradicionales de lo que puede ser una banda.
+</main>
+
+<h2 id="subtitulo"> Canciones </h2>
+
+<ul class="lista-canciones">
+
+  <li onclick="toggle(this); cargarCancion('The Happy Dictator', 'videos/The Happy Dictator.mp4')">
+    The Happy Dictator
+    <div class="detalle">
+      Duración: 4:44 <br>
+      Álbum: The Mountain <br>
+      Año: 2026
+    </div>
+  </li>
+
+  <li onclick="toggle(this); cargarCancion('The Manifesto', 'videos/The Manifesto.mp4')">
+    The Manifesto
+    <div class="detalle">
+      Duración: 7:19 <br>
+      Álbum: The Mountain  <br>
+      Año: 2026
+    </div>
+  </li>
+
+  <li onclick="toggle(this); cargarCancion('Damascus', 'videos/Damascus.mp4')">
+    Damascus 
+    <div class="detalle">
+      Duración: 4:04 <br>
+      Álbum: The Mountain  <br>
+      Año: 2026
+    </div>
+  </li>
+
+</ul>
+
+<div class="reproductor">
+  <div class="info-cancion">
+    <span id="titulo">Selecciona una canción</span>
+  </div>
+
+  <div class="controles">
+    <button onclick="playVideo()">▶</button>
+    <button onclick="pauseVideo()">⏸</button>
+  </div>
+
+  <video id="player" controls width="180" height="90">
+    <source src="" type="video/mp4">
+  </video>
+</div>
+
+<script src="script2.js"></script>
+
+</body>
+</html>

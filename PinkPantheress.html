@@ -1,0 +1,91 @@
+<html>
+<head>
+<title> PinkPantheress </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style2.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="background: linear-gradient(to top, #7c0d0d 0%, #121212 90%); font-family: 'Poppins', sans-serif;">
+
+<div id="logo">
+    <img src="img/Spotify.png" width="100" height="30">
+</div>
+    
+<nav>
+    <div class="nav">
+        <a href="Inicio.html" class="nav-btn">Inicio</a>
+        <a href="PinkPantheress.html" class="nav-btn">Artista</a>
+    </div>
+</nav>
+
+<main id="principal">
+<div class="artista">
+  <img src="img/Pink.jpg" class="foto-artista">
+  <p style="color: white; font-size: xxx-large;"><b> PinkPantheress </b></p>
+</div>
+    
+<hr>
+<p style="color: white;">
+PinkPantheress es una cantante, compositora y productora británica que surgió a inicios de la década de 2020 gracias a plataformas como TikTok, donde sus canciones cortas y pegajosas se volvieron virales rápidamente. Desde el inicio, llamó la atención por su estilo único, combinando drum and bass, pop alternativo y sonidos nostálgicos inspirados en los años 2000. <br>
+Su salto a la fama llegó con temas como “Break It Off” y “Pain”, que destacaron por su duración breve y su carga emocional. En 2021 lanzó su primer mixtape, To Hell with It, consolidando su identidad musical: delicada, íntima y profundamente melancólica. <br>
+A diferencia de muchos artistas emergentes, PinkPantheress apostó por un enfoque minimalista, tanto en producción como en imagen, lo que la convirtió en una figura fresca dentro del panorama musical. Con el tiempo, ha colaborado con artistas reconocidos y ha ampliado su sonido sin perder su esencia. <br>
+Hoy en día, es considerada una de las voces más influyentes del pop alternativo moderno, destacando por transformar la nostalgia en algo completamente actual.
+</main>
+
+<h2 id="subtitulo"> Canciones </h2>
+
+<ul class="lista-canciones">
+
+  <li onclick="toggle(this); cargarCancion('Stateside', 'videos/Stateside.mp4')">
+    Stateside + Zara Larsson
+    <div class="detalle">
+      Duración: 3:04 <br>
+      Álbum: Fancy That <br>
+      Año: 2025
+    </div>
+  </li>
+
+  <li onclick="toggle(this); cargarCancion('Illegal', 'videos/Illegal.mp4')">
+    Illegal
+    <div class="detalle">
+      Duración: 2:29 <br>
+      Álbum: Fancy That <br>
+      Año: 2025
+    </div>
+  </li>
+
+  <li onclick="toggle(this); cargarCancion('Tonight', 'videos/Tonight.mp4')">
+    Tonight
+    <div class="detalle">
+      Duración: 2:54 <br>
+      Álbum: Fancy That <br>
+      Año: 2025
+    </div>
+  </li>
+
+</ul>
+
+<div class="reproductor">
+  <div class="info-cancion">
+    <span id="titulo">Selecciona una canción</span>
+  </div>
+
+  <div class="controles">
+    <button onclick="playVideo()">▶</button>
+    <button onclick="pauseVideo()">⏸</button>
+  </div>
+
+  <video id="player" controls width="180" height="90">
+    <source src="" type="video/mp4">
+  </video>
+</div>
+
+<script src="script2.js"></script>
+
+</body>
+</html>
